@@ -1,0 +1,48 @@
+LANDING — Calma Mediterranea 101
+(Luanda Man — ASIN B0H65S5CSJ — Amazon.it)
+
+CONTENUTO DELLA CARTELLA
+------------------------
+index.html          → la landing (un unico file, nessuna dipendenza)
+images/hero.png     → SPAZIO DEDICATO ALL'IMMAGINE (ora c'è un segnaposto)
+LEGGIMI.txt         → questo file
+
+
+COSA DEVI FARE (1 passaggio)
+----------------------------
+Sostituisci il file images/hero.png con la tua immagine
+"SCARICA ORA LA TUA COPIA GRATIS / OFFERTA A TEMPO LIMITATO".
+
+La pagina cerca l'immagine da sola provando, in ordine:
+    images/hero.png, images/hero.jpg, images/hero.jpeg, images/hero.webp,
+    hero.png, hero.jpg, hero.jpeg, hero.webp
+Quindi basta che il file si chiami "hero" con una di quelle estensioni.
+
+SE VEDI IL RIQUADRO TRATTEGGIATO "Immagine non trovata":
+ - il file non e' in images/ (o non si chiama hero.*)
+ - oppure hai aperto index.html staccato dalla sua cartella:
+   index.html e images/ devono restare SEMPRE insieme
+
+Formato consigliato: quadrata 1200x1200 px, PNG o JPG, sotto i 500 KB.
+
+
+DEPLOY SU VERCEL
+----------------
+1. Crea un repo su GitHub e caricaci index.html + la cartella images/
+   (mantieni la stessa struttura)
+2. Su Vercel: New Project → Import del repo → Deploy
+   Nessuna configurazione: e' un sito statico.
+
+
+LINK ALLA RECENSIONE
+--------------------
+Tutti e 3 i bottoni puntano a:
+https://www.amazon.it/review/create-review/?asin=B0H65S5CSJ
+
+Nota: e' amazon.IT (non .com). Se cambi libro, cerca "B0H65S5CSJ"
+in index.html e sostituisci l'ASIN nei 3 punti.
+
+
+ANTEPRIMA IN LOCALE
+-------------------
+Doppio click su index.html.
